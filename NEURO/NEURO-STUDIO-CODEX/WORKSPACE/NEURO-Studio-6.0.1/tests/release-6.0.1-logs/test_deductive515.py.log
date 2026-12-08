@@ -1,0 +1,4 @@
+PASS 2400 generator cases checked independently (including schedule counts and syllogism models)
+PASS all 8 practice mechanisms, DOM selections, proof rules and skipped answers
+PASS explicit incorrect answers and error feedback in all eight modes
+PASS control, daily route, history reload, 390px mobile and no page errors

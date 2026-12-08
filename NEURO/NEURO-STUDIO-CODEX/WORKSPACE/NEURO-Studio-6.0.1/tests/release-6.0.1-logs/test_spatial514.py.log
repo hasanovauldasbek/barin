@@ -1,0 +1,4 @@
+PASS 24 rotations, 35 hexominoes, 11 cube nets
+PASS 2400 independent geometry checks
+PASS all six mechanisms and feedback
+PASS drag, fold slider, 20-item control, persistence, mobile and no JS errors

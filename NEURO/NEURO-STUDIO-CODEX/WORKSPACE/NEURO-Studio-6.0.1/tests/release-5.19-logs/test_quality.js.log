@@ -1,0 +1,1 @@
+{"checks":25500,"coverage":{"sequence":{"families":7,"distinct":1396},"matrix":{"families":6,"distinct":171},"search":{"families":3,"distinct":2367},"wason":{"families":1,"distinct":499},"probability":{"families":6,"distinct":1022},"order":{"families":4,"distinct":1473},"arguments":{"families":17,"distinct":18}}}

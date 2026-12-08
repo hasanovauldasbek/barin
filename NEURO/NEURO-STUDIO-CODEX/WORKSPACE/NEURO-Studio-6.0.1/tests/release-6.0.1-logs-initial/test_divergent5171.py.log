@@ -1,0 +1,6 @@
+PASS 80 tasks, 8 lessons, duplicate normalization, round locking, required explanations and review
+Traceback (most recent call last):
+  File "/tmp/neuro601/NEURO-Studio-6.0/tests/test_divergent5171.py", line 47, in <module>
+    assert not errors,errors
+           ^^^^^^^^^^
+AssertionError: ["Failed to execute 'write' on 'Document': Illegal return statement", "Failed to execute 'write' on 'Document': Illegal return statement"]

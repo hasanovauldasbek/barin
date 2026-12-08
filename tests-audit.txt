@@ -1,0 +1,30 @@
+test_abstract520.js 0 PASS: 40000 deterministic tasks, independent answer predicates, unique choices; distinct variants by lab: 1838, 2964, 2948, 1965, 3997, 2424, 1923, 1924
+
+test_assessment526.js 0 PASS 36000 generated items; 8822 distinct observed prompts/contexts/answers; profile, import rejection, recommendations, snapshot
+
+test_complex525.js 0 PASS 10000 scenarios; 10000 distinct signatures; 400 DP vs independent aggregate oracle; phase guards, exact hypothesis, adaptation and replay
+
+test_executive523.js 0 PASS 40000 generated tasks; 17697 distinct observed signatures; 363 tower states independently enumerated; adaptive and import validation
+
+test_learn524.js 0 PASS 60000 generated tasks; 18122 distinct prompts; 21 scheduler transitions; half-life checks, budgets, calibration, import, adaptation
+
+test_learning52.js 0 {"checks":32150,"counts":{"rotation":{"distinct":1429,"families":2},"deduct":{"distinct":781,"families":12},"conditional":{"distinct":72,"families":11},"applied":{"distinct":1471,"families":8},"reading":{"distinct":12,"families":12},"pairs":{"distinct":237,"families":1},"nback":{"distinct":24,"families":3},"math":{"distinct":2548,"families":4},"pat
+test_meta_queue.js 0 PASS 7 queue boundary assertions, early repeats, success streak, error reset
+
+test_numerical522.js 0 {"total":40000,"distinctByLab":[2865,2671,2598,3653,2040,5000,5000,3403],"distinct":27230,"binomialComparisons":2020,"status":"PASS"}
+
+test_protocol53.js 0 PASS 9000 procedure / replay checks
+
+test_pwa601.js 0 PASS: SW simulated install/activation, versioned cache, no API caching, online/query navigation, offline and 503 fallback, 404 preservation
+
+test_quality.js 0 {"checks":25500,"coverage":{"sequence":{"families":7,"distinct":1396},"matrix":{"families":6,"distinct":171},"search":{"families":3,"distinct":2367},"wason":{"families":1,"distinct":499},"probability":{"families":6,"distinct":1022},"order":{"families":4,"distinct":1473},"arguments":{"families":17,"distinct":18}}}
+
+test_recovery601.js 0 PASS: preflight quota refusal, 3 crash boundaries, durable rollback, committed restore, UTF-8 and invalid Unicode
+
+test_strategy519.js 0 PASS: 32 question schemas, 8 cases, reference decision values, 6561 game matrices, 2020 portfolio comparisons with independent DP, malformed import
+
+test_systems518.js 0 PASS: 32 questions, 9 independently calculated trajectories, 1331 parameter combinations, cycle polarity and malformed import
+
+test_unified6.js 0 PASS: raw preservation, conflict, idempotence, rollback, invalid data; 2784 planner combinations
+
+test_verbal521.js 0 {"total":40000,"distinctByLab":[2924,869,556,3000,2663,3672,3936,1478],"distinct":19098,"status":"PASS"}

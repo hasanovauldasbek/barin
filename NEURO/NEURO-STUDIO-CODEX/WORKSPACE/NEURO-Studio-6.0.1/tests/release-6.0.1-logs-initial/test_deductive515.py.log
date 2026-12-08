@@ -1,0 +1,8 @@
+PASS 2400 generator cases checked independently (including schedule counts and syllogism models)
+PASS all 8 practice mechanisms, DOM selections, proof rules and skipped answers
+PASS explicit incorrect answers and error feedback in all eight modes
+Traceback (most recent call last):
+  File "/tmp/neuro601/NEURO-Studio-6.0/tests/test_deductive515.py", line 102, in <module>
+    act(p,'dlSetup:free:proof');act(p,'dlStart');p.screenshot(path=str(root/'tests'/'dl-mobile-training.png'));assert p.evaluate('document.documentElement.scrollWidth <= innerWidth+2');assert not errs,errs
+                                                                                                                                                                                                ^^^^^^^^
+AssertionError: ["Failed to execute 'write' on 'Document': Illegal return statement", "Failed to execute 'write' on 'Document': Illegal return statement"]

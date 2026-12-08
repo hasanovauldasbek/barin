@@ -1,0 +1,12 @@
+test_systems518.js 0
+test_strategy519.js 0
+test_abstract520.js 0
+test_quality.js 0
+test_server.py 0
+test_invent5173.py 0
+test_mastery5174.py 0
+test_systems518.py 0
+test_vcs5172.py 0
+test_strategy519.py 0
+test_abstract520.py 0
+test_ui.py 0

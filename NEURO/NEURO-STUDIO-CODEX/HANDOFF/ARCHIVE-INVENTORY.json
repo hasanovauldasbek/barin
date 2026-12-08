@@ -1,0 +1,340 @@
+{
+  "baseline": "NEURO-Studio-6.0.1-full.zip",
+  "baseline_sha256": "a586a0d2151d8f0ce27e7947100718c484f315f2cb786d2b3368fb0bda49a8e7",
+  "masters": [
+    {
+      "name": "NEURO-STUDIO-MASTER-5.17.3-2026-12-01.zip",
+      "bytes": 80941324,
+      "sha256": "eab55da2dc90f0dd06728bc2bd73fd8d9c4c0144f0a14f571a92235ec77a69e0"
+    },
+    {
+      "name": "NEURO-STUDIO-MASTER-5.17.4-2026-12-01.zip",
+      "bytes": 96014710,
+      "sha256": "a44abe52eb9847dec9b0dc53e431db7d3510329039ee1657a6dcb0997a63b474"
+    },
+    {
+      "name": "NEURO-STUDIO-MASTER-5.18-2026-12-01.zip",
+      "bytes": 111657734,
+      "sha256": "49e1154f80f10e09921d303716ecece4ec0bcb89461fe253b68bcaf102eac951"
+    },
+    {
+      "name": "NEURO-STUDIO-MASTER-5.19-2026-12-01.zip",
+      "bytes": 130258572,
+      "sha256": "ce51f5141fc8e00fbcb379709756d9a468b193804ef8b3f0a06e333d6df83994"
+    },
+    {
+      "name": "NEURO-STUDIO-MASTER-5.20-2026-12-01.zip",
+      "bytes": 151853564,
+      "sha256": "55ecfa71c87aa87319a71d57186e6cb891aa59cbaf1a9f14f085051592a20021"
+    },
+    {
+      "name": "NEURO-STUDIO-MASTER-5.21-2026-12-01.zip",
+      "bytes": 176308444,
+      "sha256": "7a1ca0583abf866b0cb532c1531bebbfcda8707c49d2ab6fb34aef5152532b1d"
+    },
+    {
+      "name": "NEURO-STUDIO-MASTER-5.22-2026-12-01.zip",
+      "bytes": 204362537,
+      "sha256": "1b740a3307ba3d5935d8d165b9e2ea96b66e7b428693cb567304b553c10b38e8"
+    },
+    {
+      "name": "NEURO-STUDIO-MASTER-5.23-2026-12-01.zip",
+      "bytes": 236368911,
+      "sha256": "757cbce25f166cf682a1120fb5e81c4e9898670103b49517187abd7481613fa7"
+    }
+  ],
+  "full_releases": [
+    {
+      "name": "NEURO-Studio-3-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-3-full.zip",
+      "files": 14,
+      "sha256": "e91c58288a24623ae551530eaae05f236389541acceb0b1d73a5f5ac36ae07ef",
+      "bytes": 117605
+    },
+    {
+      "name": "NEURO-Studio-4-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-4-full.zip",
+      "files": 18,
+      "sha256": "d75ebcfa0c843a0c0c55ccc8ae7ff8d6bd3370f811da3ad6b1706631cfe2c2e6",
+      "bytes": 154739
+    },
+    {
+      "name": "NEURO-Studio-5-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5-full.zip",
+      "files": 27,
+      "sha256": "bbb68f8bad063130e86a7c1b0db62cab0adf02080a33b9610f3bf300532827a3",
+      "bytes": 198809
+    },
+    {
+      "name": "NEURO-Studio-5.1-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.1-full.zip",
+      "files": 36,
+      "sha256": "e5ff43ff5e884f4e71fdd7d2c0e12020877cd5176f976aeac0323436f218cf6a",
+      "bytes": 273933
+    },
+    {
+      "name": "NEURO-Studio-5.11-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.11-full.zip",
+      "files": 93,
+      "sha256": "66479ee9c77dcca1513c58aa4cabb8e571efb2ccbefc336cd675bbe0698f1d4b",
+      "bytes": 920360
+    },
+    {
+      "name": "NEURO-Studio-5.11.1-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.11.1-full.zip",
+      "files": 99,
+      "sha256": "b0082c90107e408995bae54d7dde27eb8a798375ba4472d2dc1552faaff6b950",
+      "bytes": 957365
+    },
+    {
+      "name": "NEURO-Studio-5.13-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.13-full.zip",
+      "files": 105,
+      "sha256": "4fa300486ffdca69e60e217e384038c3bac7a7e7404a5062e760d387c2c5f1d8",
+      "bytes": 1014006
+    },
+    {
+      "name": "NEURO-Studio-5.13.1-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.13.1-full.zip",
+      "files": 111,
+      "sha256": "c0c52ab01ad1dc871041eaa08acbd6f6123da863a48a8bc5ca94acfae832137e",
+      "bytes": 1063590
+    },
+    {
+      "name": "NEURO-Studio-5.14-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.14-full.zip",
+      "files": 118,
+      "sha256": "41bb25df962a20250f1ccacdb1f917d7e57a3d621eecc8142f91550ae7f1751f",
+      "bytes": 1123150
+    },
+    {
+      "name": "NEURO-Studio-5.15-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.15-full.zip",
+      "files": 124,
+      "sha256": "e7251e0d00112332a7fbc049a699a7633e5e450f0b076a540db74b92d11154ae",
+      "bytes": 1186266
+    },
+    {
+      "name": "NEURO-Studio-5.16.1-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.16.1-full.zip",
+      "files": 135,
+      "sha256": "f37a894d689d671e4d975aa82be48b6a3753874ada73fae0be406af2ec4fc452",
+      "bytes": 1262867
+    },
+    {
+      "name": "NEURO-Studio-5.16.2-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.16.2-full.zip",
+      "files": 140,
+      "sha256": "895cf8c83bbad33855db4b6ce315713ee7b4c8089161d40db650070445e38382",
+      "bytes": 1312811
+    },
+    {
+      "name": "NEURO-Studio-5.16.3-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.16.3-full.zip",
+      "files": 139,
+      "sha256": "33c30f371796b3d8a499b6aa763c1eec86e6c20c197458e7a2321e20bab8f919",
+      "bytes": 1358468
+    },
+    {
+      "name": "NEURO-Studio-5.16.4-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.16.4-full.zip",
+      "files": 146,
+      "sha256": "1dd5bbc292bc2f902b09af5bee16446d6835b60dae8a062caae8137daef56bf3",
+      "bytes": 1455840
+    },
+    {
+      "name": "NEURO-Studio-5.16.5-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.16.5-full.zip",
+      "files": 157,
+      "sha256": "96ad2b7917a9c631c8e4f34fec4ed1c8ea769dcdf49e631c138c87b2ccbf7997",
+      "bytes": 1576934
+    },
+    {
+      "name": "NEURO-Studio-5.17-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.17-full.zip",
+      "files": 157,
+      "sha256": "eef68f1429ed0378b23ff7e492a44adb2353166cf5d0e3a868be946c9c5c5273",
+      "bytes": 1527222
+    },
+    {
+      "name": "NEURO-Studio-5.17.1-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.17.1-full.zip",
+      "files": 162,
+      "sha256": "c7966e605de88399bad32be6e94a17e95a136b88fab52f6d02a5899ac4aa5a2b",
+      "bytes": 1616347
+    },
+    {
+      "name": "NEURO-Studio-5.17.2-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.17.2-full.zip",
+      "files": 167,
+      "sha256": "3ebdcac1e0847092de5ca2cac9ab17eff1a90b28221cdc02e05b48adfbd3e78d",
+      "bytes": 1670773
+    },
+    {
+      "name": "NEURO-Studio-5.17.3-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.17.3-full.zip",
+      "files": 172,
+      "sha256": "42d822825ffbdcbb462b06d7557ecaab6a95758224fb3ffa48c6b9b25630e9b3",
+      "bytes": 1745357
+    },
+    {
+      "name": "NEURO-Studio-5.2-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.2-full.zip",
+      "files": 36,
+      "sha256": "145c078c3e412847f8ca7fbbcb5d11da6dd0a61007057d29b9d512e2c6597bba",
+      "bytes": 318324
+    },
+    {
+      "name": "NEURO-Studio-5.3-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.3-full.zip",
+      "files": 44,
+      "sha256": "3b1e8195e2555073765d8a37efb0713ad8459a20af5cb502641b861cb9a82ee5",
+      "bytes": 346019
+    },
+    {
+      "name": "NEURO-Studio-5.4-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.4-full.zip",
+      "files": 43,
+      "sha256": "d479741defc991418371a8c0eba05132b51ab6ef3181089a53a48ae4c915c529",
+      "bytes": 382013
+    },
+    {
+      "name": "NEURO-Studio-5.5-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.5-full.zip",
+      "files": 51,
+      "sha256": "425ddc3d1dade55052829a608838bdfbe07831a4ec6a0295ea1734d8463ab129",
+      "bytes": 417228
+    },
+    {
+      "name": "NEURO-Studio-5.6-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.6-full.zip",
+      "files": 60,
+      "sha256": "4590aea5fec0167ff4680ce79e1f470fb28f8e397247469322a096d4bd27c596",
+      "bytes": 490102
+    },
+    {
+      "name": "NEURO-Studio-5.7-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.7-full.zip",
+      "files": 66,
+      "sha256": "9f4a98574bd02cd9c0a6a6ca8e4f46eaa73ff92a3c818f18834c95d2d796a004",
+      "bytes": 543259
+    },
+    {
+      "name": "NEURO-Studio-5.8-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.8-full.zip",
+      "files": 66,
+      "sha256": "238197843368d3475a4562444b9c66e49f837df50b6172f26469f9532dde17a0",
+      "bytes": 569053
+    },
+    {
+      "name": "NEURO-Studio-5.8.1-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.8.1-full.zip",
+      "files": 70,
+      "sha256": "985bb03b2de836c3be087379fae47ea6ba80e3c9cd4b4f3f104a5dc04bac1de5",
+      "bytes": 593606
+    },
+    {
+      "name": "NEURO-Studio-5.8.2-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.8.2-full.zip",
+      "files": 74,
+      "sha256": "e0c2ca1139976a186c91596ed3fe6cd5ba7c1b530b0c7e30400118e6cbd569b0",
+      "bytes": 660014
+    },
+    {
+      "name": "NEURO-Studio-5.9-full.zip",
+      "path": "HISTORY/EARLY/releases/NEURO-Studio-5.9-full.zip",
+      "files": 85,
+      "sha256": "7e6972bdf088ac37b2d9653295d8e99c18bfa9d06ce73f1bf0424ead8c4be14e",
+      "bytes": 708513
+    },
+    {
+      "name": "NEURO-Studio-5.17.4-full.zip",
+      "path": "HISTORY/RELEASES/5.17.4/NEURO-Studio-5.17.4-full.zip",
+      "files": 224,
+      "sha256": "4baaddef00a0992cdc0ce3ed7d960b404c503f55d98a354e6f3a4c67647dfd75",
+      "bytes": 13194659
+    },
+    {
+      "name": "NEURO-Studio-5.18-full.zip",
+      "path": "HISTORY/RELEASES/5.18/NEURO-Studio-5.18-full.zip",
+      "files": 242,
+      "sha256": "442f48d907a3e26494186815fa4927e0c61828c90dd78595a8bc455eb792e836",
+      "bytes": 14205441
+    },
+    {
+      "name": "NEURO-Studio-5.19-full.zip",
+      "path": "HISTORY/RELEASES/5.19/NEURO-Studio-5.19-full.zip",
+      "files": 265,
+      "sha256": "cf14df4467be0c1c41bb7c1549c0ddb6e374e36a0b9f46d3733f19dd00d9b633",
+      "bytes": 16139251
+    },
+    {
+      "name": "NEURO-Studio-5.20-full.zip",
+      "path": "HISTORY/RELEASES/5.20/NEURO-Studio-5.20-full.zip",
+      "files": 293,
+      "sha256": "c69f01ae03fdadb3571390e813018b2c081636afa863a4d120f08c5f537fbf7e",
+      "bytes": 18598573
+    },
+    {
+      "name": "NEURO-Studio-5.21-full.zip",
+      "path": "HISTORY/RELEASES/5.21/NEURO-Studio-5.21-full.zip",
+      "files": 325,
+      "sha256": "ce60498ceca5b56b1498b762832db2e1390a5d6a99f458131df8a0497242a213",
+      "bytes": 21168556
+    },
+    {
+      "name": "NEURO-Studio-5.22-full.zip",
+      "path": "HISTORY/RELEASES/5.22/NEURO-Studio-5.22-full.zip",
+      "files": 361,
+      "sha256": "aeac08959a0e6a6c364c4d3ccf0b3e0d29385096f02e5a8491c167c5a85e4eb3",
+      "bytes": 24405464
+    },
+    {
+      "name": "NEURO-Studio-5.23-full.zip",
+      "path": "HISTORY/RELEASES/5.23/NEURO-Studio-5.23-full.zip",
+      "files": 400,
+      "sha256": "67384ff85d8e8db238d23636714a1150739fe31c797926e4cd213e391d5bee73",
+      "bytes": 27962765
+    },
+    {
+      "name": "NEURO-Studio-5.24-full.zip",
+      "path": "HISTORY/RELEASES/5.24/NEURO-Studio-5.24-full.zip",
+      "files": 435,
+      "sha256": "1b538af5e2ed9b36ca89ced4f8a99e145df4af01d212f3b8877df2edf618d200",
+      "bytes": 30182806
+    },
+    {
+      "name": "NEURO-Studio-5.25-full.zip",
+      "path": "HISTORY/RELEASES/5.25/NEURO-Studio-5.25-full.zip",
+      "files": 473,
+      "sha256": "5ada9a83a9f3e626e42cd3697edfb7feeb22d963868d3a6aa4ddf554074e1d5e",
+      "bytes": 32110254
+    },
+    {
+      "name": "NEURO-Studio-5.26-full.zip",
+      "path": "HISTORY/RELEASES/5.26/NEURO-Studio-5.26-full.zip",
+      "files": 515,
+      "sha256": "18fa65a34a79200c592b4030c75f0b6b7d0dc822f079a045407a32ec7f492da0",
+      "bytes": 33808206
+    },
+    {
+      "name": "NEURO-Studio-6.0-full.zip",
+      "path": "HISTORY/RELEASES/6.0/NEURO-Studio-6.0-full.zip",
+      "files": 563,
+      "sha256": "e62a1c54a142225690b88d2e13984bb50cda48639e7e3707fce90bc8c21fd2ce",
+      "bytes": 36079264
+    },
+    {
+      "name": "NEURO-Studio-6.0.1-full.zip",
+      "path": "HISTORY/RELEASES/6.0.1/NEURO-Studio-6.0.1-full.zip",
+      "files": 797,
+      "sha256": "a586a0d2151d8f0ce27e7947100718c484f315f2cb786d2b3368fb0bda49a8e7",
+      "bytes": 78030280
+    }
+  ],
+  "gaps": [
+    "5.10 and 5.12 separate originals",
+    "MASTER 5.24 through 6.0.1 originals",
+    "verbatim chat transcripts and personal local data"
+  ]
+}

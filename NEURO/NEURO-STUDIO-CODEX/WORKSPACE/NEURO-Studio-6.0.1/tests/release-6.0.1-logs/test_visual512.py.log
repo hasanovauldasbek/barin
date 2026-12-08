@@ -1,0 +1,4 @@
+PASS 4200 independently checked generated stimuli
+PASS all six visual demos, real Corsi timing
+PASS six practice modes, wrong/correct answers and real timed pattern
+PASS span stopping, balanced change control, persistence, mobile, interruption

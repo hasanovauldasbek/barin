@@ -1,0 +1,7 @@
+PASS 30 independent scenario answer keys
+PASS 30 full DOM scenarios incl 10 deliberate errors, probe and export
+Traceback (most recent call last):
+  File "/tmp/neuro601/NEURO-Studio-6.0/tests/test_bias5162.py", line 48, in <module>
+    assert not errors,errors;print('PASS history, restored 30 records, validation, mobile 390px; no page errors',flush=True);b.close()
+           ^^^^^^^^^^
+AssertionError: ["Failed to execute 'write' on 'Document': Illegal return statement", "Failed to execute 'write' on 'Document': Illegal return statement"]

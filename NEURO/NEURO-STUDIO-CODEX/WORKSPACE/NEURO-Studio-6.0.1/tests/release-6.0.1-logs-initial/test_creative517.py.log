@@ -1,0 +1,6 @@
+PASS 60 browser tasks; mandatory field validation; 10 lessons; duplicates; 6 association comparisons
+Traceback (most recent call last):
+  File "/tmp/neuro601/NEURO-Studio-6.0/tests/test_creative517.py", line 45, in <module>
+    act(p,'nav:schulte57');assert p.locator('h1').count()==1;act(p,'nav:creative517');assert p.locator('.cr-module').count()==10;assert not errors,errors
+                                                                                                                                        ^^^^^^^^^^
+AssertionError: ["Failed to execute 'write' on 'Document': Illegal return statement", "Failed to execute 'write' on 'Document': Illegal return statement"]

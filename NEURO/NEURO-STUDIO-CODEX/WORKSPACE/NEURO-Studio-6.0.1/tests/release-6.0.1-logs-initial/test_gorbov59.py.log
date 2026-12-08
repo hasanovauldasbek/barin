@@ -1,0 +1,6 @@
+PASS 3000 layouts, independent target sequence and formula
+Traceback (most recent call last):
+  File "/tmp/neuro601/NEURO-Studio-6.0/tests/test_gorbov59.py", line 27, in <module>
+    assert not errors,errors
+           ^^^^^^^^^^
+AssertionError: ["Failed to execute 'write' on 'Document': Illegal return statement", "Failed to execute 'write' on 'Document': Illegal return statement"]

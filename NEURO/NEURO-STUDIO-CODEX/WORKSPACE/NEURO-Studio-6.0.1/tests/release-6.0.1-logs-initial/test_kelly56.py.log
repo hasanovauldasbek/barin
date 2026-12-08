@@ -1,0 +1,8 @@
+PASS 300 seeds x 3 generators, 12,000 arithmetic solutions, 70-day distribution, recall scoring
+PASS 4 modules UI
+PASS day 1
+Traceback (most recent call last):
+  File "/tmp/neuro601/NEURO-Studio-6.0/tests/test_kelly56.py", line 46, in <module>
+    assert not errors,errors;print('PASS UI: trial, wrong and right answers, countdown, input, count self-report, Stroop blocks, day route, persistence, mobile, interruption',flush=True);b.close()
+           ^^^^^^^^^^
+AssertionError: ["Failed to execute 'write' on 'Document': Illegal return statement", "Failed to execute 'write' on 'Document': Illegal return statement"]

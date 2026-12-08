@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/tmp/neuro601/NEURO-Studio-6.0/tests/test_abstract520.py", line 42, in <module>
+    act('nav:strategy519');assert p.locator('.sg-labs .sg-tile').count()==8;assert not errors,errors;b.close()
+                                                                                   ^^^^^^^^^^
+AssertionError: ["Failed to execute 'write' on 'Document': Illegal return statement", "Failed to execute 'write' on 'Document': Illegal return statement"]

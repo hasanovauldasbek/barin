@@ -1,0 +1,312 @@
+[
+  {
+    "test": "test_abstract520.js",
+    "exit": 0,
+    "seconds": 2.25
+  },
+  {
+    "test": "test_assessment526.js",
+    "exit": 0,
+    "seconds": 1.35
+  },
+  {
+    "test": "test_complex525.js",
+    "exit": 0,
+    "seconds": 0.66
+  },
+  {
+    "test": "test_executive523.js",
+    "exit": 0,
+    "seconds": 1.65
+  },
+  {
+    "test": "test_learn524.js",
+    "exit": 0,
+    "seconds": 0.48
+  },
+  {
+    "test": "test_learning52.js",
+    "exit": 0,
+    "seconds": 9.05
+  },
+  {
+    "test": "test_meta_queue.js",
+    "exit": 0,
+    "seconds": 0.09
+  },
+  {
+    "test": "test_numerical522.js",
+    "exit": 0,
+    "seconds": 3.15
+  },
+  {
+    "test": "test_protocol53.js",
+    "exit": 0,
+    "seconds": 6.29
+  },
+  {
+    "test": "test_quality.js",
+    "exit": 0,
+    "seconds": 4.49
+  },
+  {
+    "test": "test_recovery601.js",
+    "exit": 0,
+    "seconds": 0.75
+  },
+  {
+    "test": "test_strategy519.js",
+    "exit": 0,
+    "seconds": 0.3
+  },
+  {
+    "test": "test_systems518.js",
+    "exit": 0,
+    "seconds": 0.2
+  },
+  {
+    "test": "test_unified6.js",
+    "exit": 0,
+    "seconds": 0.2
+  },
+  {
+    "test": "test_verbal521.js",
+    "exit": 0,
+    "seconds": 2.67
+  },
+  {
+    "test": "test_abstract520.py",
+    "exit": 0,
+    "seconds": 15.36
+  },
+  {
+    "test": "test_assessment526.py",
+    "exit": 0,
+    "seconds": 18.37
+  },
+  {
+    "test": "test_assoc513.py",
+    "exit": 0,
+    "seconds": 16.84
+  },
+  {
+    "test": "test_bias5162.py",
+    "exit": 0,
+    "seconds": 19.93
+  },
+  {
+    "test": "test_complex525.py",
+    "exit": 0,
+    "seconds": 12.27
+  },
+  {
+    "test": "test_creative517.py",
+    "exit": 0,
+    "seconds": 35.22
+  },
+  {
+    "test": "test_critical516.py",
+    "exit": 0,
+    "seconds": 14.16
+  },
+  {
+    "test": "test_decision5163.py",
+    "exit": 0,
+    "seconds": 23.77
+  },
+  {
+    "test": "test_deductive515.py",
+    "exit": 0,
+    "seconds": 25.74
+  },
+  {
+    "test": "test_design58.py",
+    "exit": 0,
+    "seconds": 7.09
+  },
+  {
+    "test": "test_divergent5171.py",
+    "exit": 0,
+    "seconds": 11.94
+  },
+  {
+    "test": "test_executive523.py",
+    "exit": 0,
+    "seconds": 15.34
+  },
+  {
+    "test": "test_experience581.py",
+    "exit": 0,
+    "seconds": 9.59
+  },
+  {
+    "test": "test_gorbov59.py",
+    "exit": 0,
+    "seconds": 12.33
+  },
+  {
+    "test": "test_integration.py",
+    "exit": 1,
+    "seconds": 3.1
+  },
+  {
+    "test": "test_invent5173.py",
+    "exit": 0,
+    "seconds": 8.58
+  },
+  {
+    "test": "test_kelly56.py",
+    "exit": 0,
+    "seconds": 16.15
+  },
+  {
+    "test": "test_lab54.py",
+    "exit": 0,
+    "seconds": 18.73
+  },
+  {
+    "test": "test_lab55.py",
+    "exit": 0,
+    "seconds": 11.9
+  },
+  {
+    "test": "test_learn524.py",
+    "exit": 0,
+    "seconds": 8.21
+  },
+  {
+    "test": "test_learning52_ui.py",
+    "exit": 0,
+    "seconds": 7.78
+  },
+  {
+    "test": "test_mastery5174.py",
+    "exit": 0,
+    "seconds": 10.7
+  },
+  {
+    "test": "test_meta5165.py",
+    "exit": 0,
+    "seconds": 23.15
+  },
+  {
+    "test": "test_nback511.py",
+    "exit": 0,
+    "seconds": 15.8
+  },
+  {
+    "test": "test_numerical522.py",
+    "exit": 0,
+    "seconds": 12.91
+  },
+  {
+    "test": "test_professional5164.py",
+    "exit": 0,
+    "seconds": 28.74
+  },
+  {
+    "test": "test_protocol53_ui.py",
+    "exit": 0,
+    "seconds": 7.3
+  },
+  {
+    "test": "test_protocols.py",
+    "exit": 0,
+    "seconds": 5.88
+  },
+  {
+    "test": "test_quality_ui.py",
+    "exit": 0,
+    "seconds": 3.92
+  },
+  {
+    "test": "test_reference582.py",
+    "exit": 0,
+    "seconds": 6.64
+  },
+  {
+    "test": "test_schulte57.py",
+    "exit": 0,
+    "seconds": 12.32
+  },
+  {
+    "test": "test_server.py",
+    "exit": 0,
+    "seconds": 2.05
+  },
+  {
+    "test": "test_spatial514.py",
+    "exit": 0,
+    "seconds": 12.78
+  },
+  {
+    "test": "test_stability601.py",
+    "exit": 0,
+    "seconds": 1.66
+  },
+  {
+    "test": "test_strategy519.py",
+    "exit": 0,
+    "seconds": 11.55
+  },
+  {
+    "test": "test_stroop510.py",
+    "exit": 0,
+    "seconds": 16.65
+  },
+  {
+    "test": "test_systems518.py",
+    "exit": 0,
+    "seconds": 9.91
+  },
+  {
+    "test": "test_ui.py",
+    "exit": 0,
+    "seconds": 13.26
+  },
+  {
+    "test": "test_unified6_mock_ui.py",
+    "exit": 0,
+    "seconds": 6.97
+  },
+  {
+    "test": "test_unified6_server.py",
+    "exit": 0,
+    "seconds": 2.08
+  },
+  {
+    "test": "test_unified6_ui.py",
+    "exit": 1,
+    "seconds": 2.15
+  },
+  {
+    "test": "test_ux_mock.py",
+    "exit": 0,
+    "seconds": 6.97
+  },
+  {
+    "test": "test_vcs5172.py",
+    "exit": 0,
+    "seconds": 9.09
+  },
+  {
+    "test": "test_verbal521.py",
+    "exit": 0,
+    "seconds": 11.51
+  },
+  {
+    "test": "test_visual512.py",
+    "exit": 0,
+    "seconds": 13.84
+  },
+  {
+    "test": "test_pwa601.js",
+    "exit": 0,
+    "seconds": null
+  },
+  {
+    "test": "test_recovery601_ui.py",
+    "exit": 0,
+    "seconds": null
+  }
+]

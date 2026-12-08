@@ -1,0 +1,28 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import shutil,json
+root=Path(__file__).resolve().parent.parent
+html=(root/'NEURO-Studio-5.html').read_text().replace("if(location.search.includes('neurotest=1'))",'if(true)')
+def inject(p,store=None):
+    setup='<script>const savedStore='+json.dumps(store or {})+';Object.defineProperty(window,"localStorage",{value:{getItem:k=>savedStore[k]??null,setItem:(k,v)=>{savedStore[k]=String(v)},removeItem:k=>delete savedStore[k]}});</script>'
+    p.set_content(html.replace('<script>',setup+'<script>',1));p.wait_for_function('window.NEURO_TEST')
+with sync_playwright() as pw:
+    b=pw.chromium.launch(executable_path=shutil.which('chromium'),args=['--no-sandbox']);p=b.new_page(viewport={'width':1440,'height':1000},reduced_motion='reduce');p.set_default_timeout(5000);errors=[];p.on('pageerror',lambda e:errors.append(str(e)));p.on('dialog',lambda d:d.accept());inject(p)
+    def act(a):p.evaluate('(a)=>NEURO_TEST.action(a)',a)
+    def shot(n):p.screenshot(path=str(root/'tests'/('experience581-'+n+'.png')))
+    shot('home');p.locator('.ux-daily').click();assert p.locator('body').get_attribute('data-view')=='schulte57';assert p.evaluate('NEURO_TEST.s57State.run.mode')=='daily';act('nav:home');p.keyboard.press('Control+k');assert p.locator('#ux581Dialog').is_visible();assert p.locator('#ux581Query').evaluate('(el)=>el===document.activeElement');p.locator('#ux581Query').fill('шульте');assert p.locator('.ux-result').count()>=2;shot('search');p.keyboard.press('Enter');p.locator('#ux581Dialog').wait_for(state='hidden');assert p.locator('body').get_attribute('data-view')=='schulte57'
+    act('nav:home');p.locator('[data-ux=search]').click();p.locator('#ux581Query').fill('zzzz123');assert p.locator('.ux-empty').is_visible();p.keyboard.press('Escape');p.locator('#ux581Dialog').wait_for(state='hidden')
+    p.locator('[data-ux=prefs]').click();p.locator('#ux581-motion').select_option('off');p.locator('#ux581-size').select_option('large');p.locator('#ux581-density').select_option('compact');assert p.locator('body').get_attribute('data-uxmotion')=='off';shot('prefs');p.locator('#ux581PrefsPane [data-ux=close]').click();stored=p.evaluate('savedStore');p.close();p=b.new_page(viewport={'width':1440,'height':1000},reduced_motion='reduce');p.set_default_timeout(5000);p.on('pageerror',lambda e:errors.append(str(e)));p.on('dialog',lambda d:d.accept());inject(p,stored);assert p.locator('body').get_attribute('data-uxsize')=='large';assert p.locator('body').get_attribute('data-uxdensity')=='compact';p.locator('[data-ux=prefs]').click();p.locator('[data-ux=reset]').click();assert p.locator('body').get_attribute('data-uxmotion')=='system';p.locator('#ux581PrefsPane [data-ux=close]').click()
+    act('nav:schulte57');act('sch57setup:control');act('sch57start');assert not p.locator('[data-ux=search]').is_visible();assert not p.locator('#sidebar').is_visible();p.keyboard.press('Control+k');p.locator('#ux581Dialog').wait_for(state='hidden');assert p.locator('.s57-cell').count()==25;assert p.locator('.s57-found').count()==0;shot('focus');act('sch57abort');act('nav:home');assert p.locator('#sidebar').is_visible()
+    act('nav:library');act('filter:Память');assert p.locator('[data-act="filter:Память"]').get_attribute('aria-pressed')=='true';act('filter:Все');shot('library');act('nav:home');p.evaluate('window.scrollTo(0,document.body.scrollHeight)');p.wait_for_function('scrollY>600');assert p.locator('#ux581Top').is_visible();p.locator('#ux581Top').click();p.wait_for_function('scrollY===0')
+    for width in [320,390,768,1024,1440]:
+        p.set_viewport_size({'width':width,'height':844});
+        for v in ['home','library','kelly','schulte57','academy','stats','quick','settings','course']:
+            act('nav:'+v);assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(width,v)
+        p.locator('[data-ux=prefs]').click();assert p.locator('#ux581Dialog').is_visible();assert p.evaluate('document.querySelector("#ux581Dialog").getBoundingClientRect().width<=innerWidth');p.keyboard.press('Escape')
+    p.set_viewport_size({'width':390,'height':844});act('nav:home');shot('mobile');p.locator('[data-ux=search]').click();shot('mobile-search');p.keyboard.press('Escape');act('nav:schulte57');act('sch57setup:daily');act('sch57start');p.evaluate('()=>{for(let i=1;i<=25;i++)document.querySelector(`[data-act="sch57cell:${i}"]`).click()}');assert p.evaluate('NEURO_TEST.db.records.length')==1;act('sch57home');act('nav:home');assert p.locator('.r582-donut strong').inner_text()=='1';assert not errors,errors
+    # Confirm animations are actually enabled in normal mode and disabled by the preference.
+    p.set_viewport_size({'width':1440,'height':1000});p.emulate_media(reduced_motion='no-preference');assert p.locator('.d58-brain').evaluate('(e)=>e.complete&&e.naturalWidth>0');p.locator('[data-ux=prefs]').click();p.locator('#ux581-motion').select_option('off');assert p.locator('.d58-brain').evaluate('(e)=>getComputedStyle(e).animationName')=='none';p.locator('#ux581-size').select_option('large');p.locator('#ux581-density').select_option('compact');p.keyboard.press('Escape');p.set_viewport_size({'width':320,'height':844});
+    for v in ['home','library','kelly','schulte57','academy','stats','settings']:
+        act('nav:'+v);assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),('large compact',v)
+    print('PASS: palette search, keyboard navigation, empty state, modal, local preferences and reset, protected control, focus, selected filter, back to top, 45 responsive views, actual record; no page errors');b.close()

@@ -1,0 +1,211 @@
+{
+  "output": "NEURO-CODEX-MASTER-6.0.1-REPACK.zip",
+  "bytes": 846442527,
+  "sha256": "26fe1f373f2734f445bf7df5acb9958531f4d7e75e51f4a2c6c227d2e89cd50d",
+  "parts": [
+    {
+      "file": "NEURO-CODEX-01-of-34.zip",
+      "member": "chunk-01.bin",
+      "bytes": 25165824,
+      "sha256": "946966daa6ea07e4a2eb2f160d8f296dad488a3acf33059e954074bfa7520882"
+    },
+    {
+      "file": "NEURO-CODEX-02-of-34.zip",
+      "member": "chunk-02.bin",
+      "bytes": 25165824,
+      "sha256": "b457f9d5284cc7c7afb6c7819927dc54c5708a54d63b0b199f000423c8f40774"
+    },
+    {
+      "file": "NEURO-CODEX-03-of-34.zip",
+      "member": "chunk-03.bin",
+      "bytes": 25165824,
+      "sha256": "96fd3d260f460eec54f066a808941d97e5af2fbca7f66fd885c293c8d679524a"
+    },
+    {
+      "file": "NEURO-CODEX-04-of-34.zip",
+      "member": "chunk-04.bin",
+      "bytes": 25165824,
+      "sha256": "4d438f84cae59976206967033b86c63b4b19f79cf272b4b8f2e7d3f679e174ad"
+    },
+    {
+      "file": "NEURO-CODEX-05-of-34.zip",
+      "member": "chunk-05.bin",
+      "bytes": 25165824,
+      "sha256": "0d59c35e73ef92628048168b189ab78046f66b8a3687f3e0d2043f5d8ad607d4"
+    },
+    {
+      "file": "NEURO-CODEX-06-of-34.zip",
+      "member": "chunk-06.bin",
+      "bytes": 25165824,
+      "sha256": "32f83a28989c0bca807b1fd44fd4bf3a2a8589a5667e0c2a604ac4f3cd50f19f"
+    },
+    {
+      "file": "NEURO-CODEX-07-of-34.zip",
+      "member": "chunk-07.bin",
+      "bytes": 25165824,
+      "sha256": "acfcf5609a9171072e16ad23085203075b03cfec3f89bacd3dba76b7f4b2d303"
+    },
+    {
+      "file": "NEURO-CODEX-08-of-34.zip",
+      "member": "chunk-08.bin",
+      "bytes": 25165824,
+      "sha256": "a914c31c118db9c1a339724eebaf8131fd619e3eff57adc968862bed68d4f2bf"
+    },
+    {
+      "file": "NEURO-CODEX-09-of-34.zip",
+      "member": "chunk-09.bin",
+      "bytes": 25165824,
+      "sha256": "40ab0b5fb5bfd5a47e134a03da4995d1044fa2b3e658809c2cdde22b00ac1ccb"
+    },
+    {
+      "file": "NEURO-CODEX-10-of-34.zip",
+      "member": "chunk-10.bin",
+      "bytes": 25165824,
+      "sha256": "86639f29c955b69c6f15bd3d43faf4be55084fad5428aeef026c36d907d51e82"
+    },
+    {
+      "file": "NEURO-CODEX-11-of-34.zip",
+      "member": "chunk-11.bin",
+      "bytes": 25165824,
+      "sha256": "1536c4380c51ececfea861c4e778d1c4d28e69d5224cd53002ec156c044e2319"
+    },
+    {
+      "file": "NEURO-CODEX-12-of-34.zip",
+      "member": "chunk-12.bin",
+      "bytes": 25165824,
+      "sha256": "0f14c09380bdca2f9600545c59d5d4402ba203bbd2b20165927da76827bd085f"
+    },
+    {
+      "file": "NEURO-CODEX-13-of-34.zip",
+      "member": "chunk-13.bin",
+      "bytes": 25165824,
+      "sha256": "dc688fd5ed51a65717ed27c1e05df9e0a733093cd708f7ee3fb79ca5192d2a04"
+    },
+    {
+      "file": "NEURO-CODEX-14-of-34.zip",
+      "member": "chunk-14.bin",
+      "bytes": 25165824,
+      "sha256": "d2e036c456af5085d362f36cb02b9bffe47279d541bbdbfd709399ee1d40fb6e"
+    },
+    {
+      "file": "NEURO-CODEX-15-of-34.zip",
+      "member": "chunk-15.bin",
+      "bytes": 25165824,
+      "sha256": "e1ef16d58553f788470c79c01adfbdd3eaf433546b55557cbdc57d1d8ad6b23a"
+    },
+    {
+      "file": "NEURO-CODEX-16-of-34.zip",
+      "member": "chunk-16.bin",
+      "bytes": 25165824,
+      "sha256": "8c954a2a245c7fc6b3089c3c1fd00565adeb1dc2333510beea921be99db45ce7"
+    },
+    {
+      "file": "NEURO-CODEX-17-of-34.zip",
+      "member": "chunk-17.bin",
+      "bytes": 25165824,
+      "sha256": "769f5bbae0684d07862bc25902ad497c6af27a3bb774f2bf8e97500eb7e116a6"
+    },
+    {
+      "file": "NEURO-CODEX-18-of-34.zip",
+      "member": "chunk-18.bin",
+      "bytes": 25165824,
+      "sha256": "39d75d13883222912b5e282e10e619c70f3be5cf96be27a7ea2d5ffc8885ad62"
+    },
+    {
+      "file": "NEURO-CODEX-19-of-34.zip",
+      "member": "chunk-19.bin",
+      "bytes": 25165824,
+      "sha256": "9400e4651f3568d5b157149d7f487705eae0a7160bf20f1cbbb7fe95db967815"
+    },
+    {
+      "file": "NEURO-CODEX-20-of-34.zip",
+      "member": "chunk-20.bin",
+      "bytes": 25165824,
+      "sha256": "218f7c082ed69ec1a3464c2cf3d645273d396544f3c95abefd107554b7679ebf"
+    },
+    {
+      "file": "NEURO-CODEX-21-of-34.zip",
+      "member": "chunk-21.bin",
+      "bytes": 25165824,
+      "sha256": "19a071ff7d5c429bafb13bf20ea458cabcac0113169338c9f7b1db8e249bcd76"
+    },
+    {
+      "file": "NEURO-CODEX-22-of-34.zip",
+      "member": "chunk-22.bin",
+      "bytes": 25165824,
+      "sha256": "4b9cd620446ee7a2c19281f895919d6b06c5851321aa25b7fc0e22009e02a989"
+    },
+    {
+      "file": "NEURO-CODEX-23-of-34.zip",
+      "member": "chunk-23.bin",
+      "bytes": 25165824,
+      "sha256": "c693fce23a4ce7d5856935b9c6434999db80cc9b63c1fbd4482c423b7098c2c8"
+    },
+    {
+      "file": "NEURO-CODEX-24-of-34.zip",
+      "member": "chunk-24.bin",
+      "bytes": 25165824,
+      "sha256": "9dc2b28a91e7b4ef369d307b1868c7802931f2e097841589ab9549c3bb7e3df7"
+    },
+    {
+      "file": "NEURO-CODEX-25-of-34.zip",
+      "member": "chunk-25.bin",
+      "bytes": 25165824,
+      "sha256": "b913b9e22aef905ecae21a694de1cef9c0b815a87fca17f2439dade75d5bf6c7"
+    },
+    {
+      "file": "NEURO-CODEX-26-of-34.zip",
+      "member": "chunk-26.bin",
+      "bytes": 25165824,
+      "sha256": "8742f892876081220fb0b74240be0e15a43bf2073067f7f2e25ed2b199bbf47e"
+    },
+    {
+      "file": "NEURO-CODEX-27-of-34.zip",
+      "member": "chunk-27.bin",
+      "bytes": 25165824,
+      "sha256": "85fbb47195169853b03079b0a737e4ce1b3808471495fe92c621cc568ef8bd81"
+    },
+    {
+      "file": "NEURO-CODEX-28-of-34.zip",
+      "member": "chunk-28.bin",
+      "bytes": 25165824,
+      "sha256": "e48be1bd8f63ce5dfb907e293fb559241b2d28f3f46c029b8396e7536cfc19c2"
+    },
+    {
+      "file": "NEURO-CODEX-29-of-34.zip",
+      "member": "chunk-29.bin",
+      "bytes": 25165824,
+      "sha256": "e3257be3cb0deb14b0d962ecab2a47c22ecc5ac3ac38915f8dc0814a0d946978"
+    },
+    {
+      "file": "NEURO-CODEX-30-of-34.zip",
+      "member": "chunk-30.bin",
+      "bytes": 25165824,
+      "sha256": "3ced8321775c49a08f186d1d82e70533238afbd4f8c01563aa6e59d8944542a6"
+    },
+    {
+      "file": "NEURO-CODEX-31-of-34.zip",
+      "member": "chunk-31.bin",
+      "bytes": 25165824,
+      "sha256": "36c8e8449ff00efca509358e7c3c5ba57a40b5e5bf4072c9f00da16970875030"
+    },
+    {
+      "file": "NEURO-CODEX-32-of-34.zip",
+      "member": "chunk-32.bin",
+      "bytes": 25165824,
+      "sha256": "f6444e4f09c0471191a438eec1820755189551376c35381c36b703b9c05a0a13"
+    },
+    {
+      "file": "NEURO-CODEX-33-of-34.zip",
+      "member": "chunk-33.bin",
+      "bytes": 25165824,
+      "sha256": "0b3d82595e05ca08da53e228e7bbd767708f5a358ad399d5707f7085052f4c42"
+    },
+    {
+      "file": "NEURO-CODEX-34-of-34.zip",
+      "member": "chunk-34.bin",
+      "bytes": 15970335,
+      "sha256": "4001f2ae8ce29dc76f297db1bac0d06d422c8aab1b188ae482055ba3cec9a88e"
+    }
+  ]
+}

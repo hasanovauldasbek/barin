@@ -1,0 +1,6 @@
+PASS 600 generated tasks, 1200 independent verdicts
+Traceback (most recent call last):
+  File "/tmp/neuro601/NEURO-Studio-6.0/tests/test_lab55.py", line 65, in <module>
+    assert not errors,errors;print('PASS UI: both courses, reorder, orbit, stage restrictions, reload, feedback, history, retry, mobile',flush=True);b.close()
+           ^^^^^^^^^^
+AssertionError: ["Failed to execute 'write' on 'Document': Illegal return statement", "Failed to execute 'write' on 'Document': Illegal return statement", "Failed to execute 'write' on 'Document': Illegal return statement"]

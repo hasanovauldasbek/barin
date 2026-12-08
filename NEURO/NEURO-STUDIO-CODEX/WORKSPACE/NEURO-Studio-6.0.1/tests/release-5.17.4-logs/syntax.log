@@ -1,0 +1,1 @@
+PASS: node --check tests/compiled-app.js

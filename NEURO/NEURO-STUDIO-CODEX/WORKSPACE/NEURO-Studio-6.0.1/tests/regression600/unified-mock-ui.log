@@ -1,0 +1,1 @@
+PASS: UI catalog/filter/planner, mocked localStorage, real SQLite via test bridge, export/import, reload request, 390px

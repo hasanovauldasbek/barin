@@ -1,0 +1,6 @@
+PASS: 72 keys, 40 principles, 8 matrix cells, 126 model combinations
+Traceback (most recent call last):
+  File "/tmp/neuro601/NEURO-Studio-6.0/tests/test_invent5173.py", line 41, in <module>
+    assert not errors,errors;print('PASS: 72 exercises, 40-card library search, 4 tools, validation, locked answer, history/draft, import/export, mobile; JS errors:',errors);b.close()
+           ^^^^^^^^^^
+AssertionError: ["Failed to execute 'write' on 'Document': Illegal return statement", "Failed to execute 'write' on 'Document': Illegal return statement"]

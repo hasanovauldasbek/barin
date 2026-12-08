@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/tmp/neuro601/NEURO-Studio-6.0/tests/test_design58.py", line 23, in <module>
+    assert not errors,errors;print('PASS: 15 sections, 45 responsive view checks, empty/real history, both themes, focus trap, Escape, drawer navigation, classic control without hints, actual daily completion')
+           ^^^^^^^^^^
+AssertionError: ["Failed to execute 'write' on 'Document': Illegal return statement"]

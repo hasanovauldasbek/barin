@@ -1,0 +1,3 @@
+PASS 40 scenario keys, 155 scored actions independently recomputed
+PASS all 40 DOM scenarios, 8 deliberate errors, all 8 lessons, 4 reactive tools, export
+PASS 40 restored records, draft recovery, input validation, mobile 390px, no page errors

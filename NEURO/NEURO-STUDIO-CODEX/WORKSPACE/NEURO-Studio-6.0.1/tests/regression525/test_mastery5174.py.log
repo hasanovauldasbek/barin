@@ -1,0 +1,2 @@
+PASS: bank, uniqueness, stage validation, sanitization, scores
+PASS: 24 project flows, mocked storage/reload, validation, scores, SVG/MD/JSON export, duplicate/bad import, 390px, prior navigation; JS errors: []

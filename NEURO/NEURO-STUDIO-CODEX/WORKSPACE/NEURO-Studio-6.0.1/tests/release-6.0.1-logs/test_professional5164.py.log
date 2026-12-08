@@ -1,0 +1,4 @@
+PASS 12 dossiers, 60 documents, 48 analytical keys independently reviewed
+PASS 12 complete browser dossiers / 6 lessons / 6 deliberately wrong requests and answers / export
+PASS order register dates / revised due / CSV / KPI and zero base
+PASS mocked localStorage reload / draft / workbook persistence and export / protocol filter / mobile 390px / zero page errors

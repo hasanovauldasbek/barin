@@ -1,0 +1,1 @@
+PASS 10000 scenarios; 10000 distinct signatures; 400 DP vs independent aggregate oracle; phase guards, exact hypothesis, adaptation and replay

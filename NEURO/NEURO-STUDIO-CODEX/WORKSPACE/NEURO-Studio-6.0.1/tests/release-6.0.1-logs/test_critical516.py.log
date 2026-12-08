@@ -1,0 +1,3 @@
+PASS 24 editorial judgement keys, 1296 score combinations
+PASS all 24 end-to-end cases, 4 through real DOM controls, 4 wrong-answer runs
+PASS restore 24 records, repeat flag, abort, mobile 390px, errors []

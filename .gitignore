@@ -1,0 +1,12 @@
+*.zip
+*.sqlite*
+*.db*
+*.pyc
+__pycache__/
+.env*
+.venv/
+data/
+*.pem
+*.key
+/NEURO/NEURO-STUDIO-CODEX/HISTORY/
+/NEURO/NEURO-STUDIO-CODEX/ASSETS/

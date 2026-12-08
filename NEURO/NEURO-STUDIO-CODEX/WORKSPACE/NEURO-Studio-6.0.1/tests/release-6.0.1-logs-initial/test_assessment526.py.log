@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/tmp/neuro601/NEURO-Studio-6.0/tests/test_assessment526.py", line 37, in <module>
+    p.set_viewport_size({'width':390,'height':844});act('ca26Home');shot('mobile');assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1');act('ca26Start');act('ca26Show');shot('mobile-task');assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1');assert not errors,errors;b.close()
+                                                                                                                                                                                                                                                                                               ^^^^^^^^^^
+AssertionError: ["Failed to execute 'write' on 'Document': Illegal return statement", "Failed to execute 'write' on 'Document': Illegal return statement"]

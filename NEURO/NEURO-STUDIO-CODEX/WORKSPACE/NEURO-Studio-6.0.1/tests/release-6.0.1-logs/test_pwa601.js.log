@@ -1,0 +1,1 @@
+PASS: SW simulated install/activation, versioned cache, no API caching, online/query navigation, offline and 503 fallback, 404 preservation

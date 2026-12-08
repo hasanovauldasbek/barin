@@ -1,0 +1,7 @@
+PASS 40 scenario keys, 155 scored actions independently recomputed
+PASS all 40 DOM scenarios, 8 deliberate errors, all 8 lessons, 4 reactive tools, export
+Traceback (most recent call last):
+  File "/tmp/neuro601/NEURO-Studio-6.0/tests/test_decision5163.py", line 66, in <module>
+    act(p2,'nav:decision5163');p2.screenshot(path=str(root/'tests'/'di-mobile.png'));assert p2.evaluate('document.documentElement.scrollWidth<=innerWidth+1');click(p2,'diResume');assert p2.evaluate('NEURO_TEST.diState.run.phase===1&&NEURO_TEST.diState.run.answers[0]===65');click(p2,'diNext');assert p2.locator('#diError').inner_text();p2.screenshot(path=str(root/'tests'/'di-mobile-case.png'));assert p2.evaluate('document.documentElement.scrollWidth<=innerWidth+1');assert not errors,errors
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           ^^^^^^^^^^
+AssertionError: ["Failed to execute 'write' on 'Document': Illegal return statement", "Failed to execute 'write' on 'Document': Illegal return statement"]
