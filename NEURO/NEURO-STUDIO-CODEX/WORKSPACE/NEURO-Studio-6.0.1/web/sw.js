@@ -1,5 +1,5 @@
 'use strict';
-const CACHE='neuro-studio-6.0.1-stable',ASSETS=['/index.html','/manifest.webmanifest','/icon-192.png','/icon-512.png'];
+const CACHE='neuro-studio-6.0.1-practice27',ASSETS=['/index.html','/manifest.webmanifest','/icon-192.png','/icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(u=>new Request(u,{cache:'reload'}))))));
 // Activate naturally after old tabs close: avoid mixing protocols during active sessions.
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('neuro-studio-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
