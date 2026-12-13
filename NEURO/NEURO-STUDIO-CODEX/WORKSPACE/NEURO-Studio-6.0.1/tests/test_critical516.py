@@ -31,7 +31,7 @@ with sync_playwright() as pw:
   f('ctNext');assert p.locator('.ct-new').count()==1
   if i==0:p.wait_for_timeout(220);p.screenshot(path=str(root/'tests'/'ct-case.png'),full_page=True)
   f('ctVerdict:'+str((c['last']+1)%3 if wrong else c['last']));f('ctConf:60');p.locator('#ctNote').fill('Обоснование <тест> '+c['id']);f('ctNext')
-  r=p.evaluate('NEURO_TEST.ctState.result');assert r['correct']==(1 if wrong else 3),c['id'];assert r['metrics']['critical']['note'].endswith(c['id']);assert r['protocol']==17
+  r=p.evaluate('NEURO_TEST.ctState.result');assert r['correct']==(1 if wrong else 3),c['id'];assert r['metrics']['critical']['note'].endswith(c['id']);assert r['protocol']==29;assert r['metrics']['critical']['version']==2;assert sorted(r['metrics']['critical']['checkOrder'])==[0,1,2,3]
   if i==1:
    p.screenshot(path=str(root/'tests'/'ct-result.png'),full_page=True)
    with p.expect_download() as d:click(p,'ctExport')
@@ -39,7 +39,7 @@ with sync_playwright() as pw:
  print('PASS all 24 end-to-end cases, 4 through real DOM controls, 4 wrong-answer runs',flush=True)
  act(p,'ctHistory');assert p.locator('.ct-casecard').count()==28;p.screenshot(path=str(root/'tests'/'ct-history.png'),full_page=True)
  saved=p.evaluate('savedStore');p2=b.new_page(viewport={'width':390,'height':844});p2.on('pageerror',lambda e:errors.append(str(e)));p2.on('dialog',lambda d:d.accept());inject(p2,saved)
- assert p2.evaluate('NEURO_TEST.db.records.filter(r=>r.protocol===17&&r.metrics?.critical).length')==24
+ assert p2.evaluate('NEURO_TEST.db.records.filter(r=>r.protocol===29&&r.metrics?.critical?.version===2).length')==24
  act(p2,'nav:critical516');p2.screenshot(path=str(root/'tests'/'ct-mobile.png'),full_page=True);assert p2.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
  act(p2,'ctStart:A01:control');assert p2.evaluate('NEURO_TEST.ctState.run.kind')=='review';click(p2,'ctVerdict:1');click(p2,'ctConf:60');click(p2,'ctNext');p2.screenshot(path=str(root/'tests'/'ct-mobile-case.png'),full_page=True);assert p2.evaluate('document.documentElement.scrollWidth<=innerWidth+1');click(p2,'ctAbort');assert p2.evaluate('NEURO_TEST.db.records.length')==24
  print('PASS restore 24 records, repeat flag, abort, mobile 390px, errors',errors,flush=True);assert not errors

@@ -1,4 +1,5 @@
 // Original instructional cases; no personal/organizational data. Stable IDs are part of protocol 17.
+const CURRENT_CRITICAL_PROTOCOL = 29;
 const CT17=(()=>{
 const schools=[
  ['argument','Аргументы и выводы','Отделять тезис, основания, допущения и границы вывода.','Тезис → основания → проверка допущения → вывод'],
@@ -37,5 +38,27 @@ for(let [i,c] of cases.entries()){let orders=[[2,0,3,1],[1,3,0,2],[3,2,0,1],[0,2
 const byId=id=>cases.find(c=>c.id===id);
 const same=(a,b)=>Array.isArray(a)&&a.length===b.length&&new Set(a).size===a.length&&b.every(i=>a.includes(i));
 function score(c,r){return [r.first===c.first,same(r.checks,c.keys),r.last===c.last]}
-function sanitize(x){if(!x||x.version!==1||!byId(x.caseId)||!['practice','control','review'].includes(x.kind)||![0,1,2].includes(x.first)||![0,1,2].includes(x.last)||!Array.isArray(x.checks)||x.checks.length!==2||new Set(x.checks).size!==2||!x.checks.every(i=>Number.isInteger(i)&&i>=0&&i<4)||![40,60,80,100].includes(x.conf1)||![40,60,80,100].includes(x.conf2)||typeof x.note!=='string'||x.note.length>1800||!Number.isFinite(x.ms)||x.ms<0||x.ms>86400000)return null;return {version:1,caseId:x.caseId,kind:x.kind,first:x.first,last:x.last,checks:[...x.checks],conf1:x.conf1,conf2:x.conf2,note:x.note,ms:Math.round(x.ms)}}
-return {schools,cases,byId,score,sanitize};})();
+function checkOrder(seed) {
+  return shuffle([0, 1, 2, 3], rng(seed));
+}
+
+function validCheckIds(ids, count) {
+  return Array.isArray(ids) && ids.length === count && new Set(ids).size === count &&
+    ids.every(id => Number.isInteger(id) && id >= 0 && id < 4);
+}
+
+function sanitize(x) {
+  if (!x || ![1, 2].includes(x.version) || !byId(x.caseId) ||
+      !['practice', 'control', 'review'].includes(x.kind) ||
+      ![0, 1, 2].includes(x.first) || ![0, 1, 2].includes(x.last) ||
+      !validCheckIds(x.checks, 2) || (x.version === 2 && !validCheckIds(x.checkOrder, 4)) ||
+      ![40, 60, 80, 100].includes(x.conf1) || ![40, 60, 80, 100].includes(x.conf2) ||
+      typeof x.note !== 'string' || x.note.length > 1800 ||
+      !Number.isFinite(x.ms) || x.ms < 0 || x.ms > 86400000) return null;
+  return {
+    version: x.version, caseId: x.caseId, kind: x.kind, first: x.first, last: x.last,
+    checks: [...x.checks], conf1: x.conf1, conf2: x.conf2, note: x.note, ms: Math.round(x.ms),
+    ...(x.version === 2 ? { checkOrder: [...x.checkOrder] } : {}),
+  };
+}
+return {schools,cases,byId,score,sanitize,checkOrder};})();

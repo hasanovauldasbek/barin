@@ -1,7 +1,7 @@
 // Protocol 27 changes questions in reading and applied logic. Protocols 4–7 remain available for replay.
 const BASE_PRACTICE_PROTOCOL = 7;
 const REVISED_PRACTICE_PROTOCOL = 27;
-const currentPracticeProtocol = type => type === 'reading' || type === 'applied'
+const practiceProtocol27 = type => type === 'reading' || type === 'applied'
   ? REVISED_PRACTICE_PROTOCOL : BASE_PRACTICE_PROTOCOL;
 
 const appliedMistakes = {
